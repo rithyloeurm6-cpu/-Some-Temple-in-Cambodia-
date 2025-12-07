@@ -1,0 +1,64 @@
+/* General reset and body styling */
+body {
+  margin: 0;
+  font-family: "Khmer OS", "Arial", sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Header styling */
+header {
+  background-color: #8B0000;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 2em;
+  font-weight: bold;
+}
+
+/* Container for all temple sections */
+div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: white;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Image styling */
+img {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  background-color: #ccc; /* Placeholder color for empty images */
+}
+
+/* Link (title) styling */
+a {
+  font-size: 1.5em;
+  color: #8B0000;
+  text-decoration: none;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Paragraphs under each temple */
+p {
+  font-size: 1em;
+  margin: 5px 0;
+  text-align: center;
+}
+h3{
+  text-align: center;
+}

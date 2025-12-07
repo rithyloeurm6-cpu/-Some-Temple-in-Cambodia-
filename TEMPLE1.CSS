@@ -1,0 +1,65 @@
+/* កំណត់រចនាបថទូទៅសម្រាប់តួ (body) */
+body {
+    font-family: 'Khmer OS Battambang', 'Noto Sans Khmer', Arial, sans-serif; /* ប្រើពុម្ពអក្សរខ្មែរដែលមើលទៅស្អាត */
+    line-height: 1.6; /* គម្លាតបន្ទាត់ដើម្បីងាយស្រួលអាន */
+    margin: 0; /* លុបចោលគែមខាងក្រៅលំនាំដើម */
+    padding: 20px; /* គែមខាងក្នុងសម្រាប់អត្ថបទ */
+    background-color: #f4f4f4; /* ពណ៌ផ្ទៃខាងក្រោយស្រាល */
+    color: #333; /* ពណ៌អក្សរងងឹត */
+}
+
+/* រចនាបថសម្រាប់ចំណងជើងធំ (<h1>) */
+h1 {
+    text-align: center; /* ដាក់អក្សរចំកណ្តាល */
+    color: #8b0000; /* ពណ៌ក្រហមចាស់តំណាងប្រាសាទ */
+    border-bottom: 3px solid #e0e0e0; /* បន្ទាត់ក្រោមដើម្បីញែក */
+    padding-bottom: 10px;
+}
+
+/* រចនាបថសម្រាប់ចំណងជើងរង (<h2>) */
+h2 {
+    color: #4b0082; /* ពណ៌ស្វាយចាស់ */
+    margin-top: 30px;
+    border-left: 5px solid #ffcc00; /* បន្ទាត់ឆ្វេងពណ៌មាស */
+    padding-left: 10px;
+}
+
+/* រចនាបថសម្រាប់កថាខណ្ឌ (p) */
+p {
+    margin-bottom: 20px;
+    text-align: justify; /* តម្រឹមអត្ថបទឲ្យពេញ */
+}
+
+/* រចនាបថសម្រាប់រូបភាព (img) */
+img {
+    max-width: 100%; /* ធានាថារូបភាពមិនលើសពីទទឹងអេក្រង់ */
+    height: auto; /* កំណត់កម្ពស់ដោយស្វ័យប្រវត្តិ */
+    display: block; /* ធ្វើឲ្យរូបភាពឈរលើបន្ទាត់តែមួយ */
+    margin: 15px auto; /* ដាក់រូបភាពចំកណ្តាល និងមានគម្លាត */
+    border: 5px solid #fff; /* ស៊ុមពណ៌ស */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* ស្រមោលបន្តិច */
+}
+
+/* រចនាបថសម្រាប់ធាតុបញ្ជី (li) */
+li {
+    margin-bottom: 10px;
+    list-style-type: '👉'; /* ប្រើសញ្ញាផ្សេងជំនួសចំណុចខ្មៅ */
+    padding-left: 10px;
+}
+
+/* រចនាបថសម្រាប់តំណភ្ជាប់ (a) */
+a {
+    color: #007bff; /* ពណ៌ខៀវសម្រាប់តំណ */
+    text-decoration: none; /* លុបបន្ទាត់ក្រោម */
+}
+
+a:hover {
+    text-decoration: underline; /* បង្ហាញបន្ទាត់ក្រោមនៅពេលដាក់កណ្ដុរពីលើ */
+}
+
+/* រចនាបថសម្រាប់អក្សរទ្រេត (i) នៅក្នុងកថាខណ្ឌទីពីរ */
+i {
+    display: block; /* ដាក់នៅលើបន្ទាត់ថ្មី */
+    color: #008080; /* ពណ៌ខៀវបៃតង */
+    font-style: italic;
+    font-weight: bold
